@@ -1,0 +1,10 @@
+mail:
+  username: carinac@wicresoft.com
+  password: 2211522Ym.
+excel:
+  path: output
+  filename: 员工考勤审批
+  keywords: [ '公共', '保障', '共有', '配售','配租','选房','摇号','认购', '租赁','房源','剩余房源' ]
+
+log:
+  path: logs
